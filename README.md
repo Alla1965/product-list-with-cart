@@ -55,5 +55,5 @@ Key implementation details include:
 - Live Site URL: [add-your-live-site-link-here](https://product-list-with-cart-ten-woad.vercel.app/)
 
 
-**Alla Savranska** · [Contact me on LinkedIn](https://www.linkedin.com/in/alla-savranska/) · [GitHub](https://github.com/Alla1965)
+**Alla Savranska** · [Live Demo](https://www.linkedin.com/in/alla-savranska/) · [GitHub](https://github.com/Alla1965)
 
