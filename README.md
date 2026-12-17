@@ -1,53 +1,39 @@
-# Product List with Cart
+# Notes — Personal Note-Taking App
 
-A responsive product list page with a shopping cart.  
-Users can add products to the cart, change quantities, remove items, and confirm an order.
+[Live demo](https://note-taking-web-app-vinb.vercel.app/) · [Source code](https://github.com/Alla1965/note-taking-web-app)
 
-## Overview
+Notes helps people keep project ideas, meeting notes, and checklists in one place. Users can group notes by topic, find a detail they remember from the text, and archive finished work without losing it.
 
-This project was built as a Frontend Mentor challenge.  
-The goal was to practice working with React components, state, product data, and cart logic.
+## My role
 
-## Features
+I built the responsive interface in React and integrated Supabase for sign-in and note storage. I used React Router to give individual notes and filtered views their own URLs. On desktop, the note list and editor sit side by side. On smaller screens, the editor opens in a separate view to leave more room for writing.
 
-- View a list of products
-- Add products to the cart
-- Increase or decrease product quantity
-- Remove products from the cart
-- See the total order price
-- Confirm the order
-- Responsive layout for mobile and desktop screens
+## How it works
 
-## Technologies Used
+- **Write and organize.** Create, edit, or delete a note. Add multiple tags so the same note can appear under several topics.
+- **Find a detail.** Filter by tag, then search titles, note text, and tags. Search also works in the archive.
+- **Keep active work in focus.** Archive completed notes and restore them when a project resumes.
+- **Customize the workspace.** Choose a color theme and a font for reading and writing.
+- **Manage an account.** Sign in with Google or email and password, change a password, or request a password reset link.
 
-- React
-- JavaScript
-- CSS
-- Vite
+## A closer look at search
 
-## Project Structure
+Imagine you saved a supplier’s phone number in a note called “Launch checklist.” Select the launch tag, then type “supplier.” The app finds the note even if that word appears only in the body.
 
-src/
-- assets
- - - components
- - - data
- - - App.jsx
- - - main.jsx
- - - index.css
+I built the search to narrow the list by tag first, then look for the search term within those results. It ignores capitalization and uses notes already loaded in the browser, so typing does not trigger a database request for every keystroke.
 
-## What I Learned
-While building this project, I practiced:
-- creating reusable React components
-- passing data with props
-- managing cart state
- -rendering lists with .map()
-- working with conditional rendering
-- calculating totals based on product quantity
+## Tech stack
 
- ## Links
-- Solution URL: https://github.com/Alla1965/product-list-with-cart
-- Live Site URL: [add-your-live-site-link-here](https://product-list-with-cart-ten-woad.vercel.app/)
+| Area | Tools |
+| --- | --- |
+| Interface | React, JavaScript, Tailwind CSS |
+| Navigation | React Router |
+| Authentication and storage | Supabase Auth, PostgreSQL |
+| Build and deployment | Vite, Vercel |
 
-## Author
- - GitHub - Alla1965
- - Frontend Mentor - Alla1965
+## Work with me
+
+I’m available for freelance projects involving responsive React interfaces, search and filtering, and Supabase integration.
+
+**Alla Savranska** · [Contact me on LinkedIn](https://www.linkedin.com/in/alla-savranska/) · [GitHub](https://github.com/Alla1965)
+
